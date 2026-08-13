@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+*.jar binary
+*.war binary
+*.class binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+
+*.bat text eol=crlf
+mvnw.cmd text eol=crlf

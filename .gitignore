@@ -1,0 +1,27 @@
+# Build output
+target/
+build/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+nb-configuration.xml
+
+# Logs
+*.log
+
+# Local environment / secrets
+.env
+.env.*
+.certs/
